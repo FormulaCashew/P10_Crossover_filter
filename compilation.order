@@ -1,0 +1,4 @@
+.\src\DigitalFilter.vhd
+.\src\CoefficientsROM.vhd
+.\src\DigitalFilter_2.vhd
+.\src\DigitalFilter_tb.vhd
